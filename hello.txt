@@ -1,0 +1,3 @@
+Hello, MonkeyCode!
+
+这是一个示例文件。
